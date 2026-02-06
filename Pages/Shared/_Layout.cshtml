@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - EmployeManagement</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <header class="app-header">
+        <div class="container header-content">
+            <a class="brand" asp-area="" asp-page="/Index">EmployeManagement</a>
+            <nav class="nav-links">
+                <a asp-area="" asp-page="/Index">Home</a>
+                <a asp-area="" asp-page="/Privacy">Privacy</a>
+            </nav>
+        </div>
+    </header>
+    <div class="container">
+        <main role="main" class="content">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            EmployeManagement
+        </div>
+    </footer>
+
+    <script src="~/js/app.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
